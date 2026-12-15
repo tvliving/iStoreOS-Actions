@@ -1,8 +1,8 @@
 name: 💿 St2_Build-iStoreOS-using-ib2410
 on:
-  #定时编译：每天 UTC 00:40（北京时间 08:40）
+  #定时编译：每天 UTC 02:40（北京时间 10:40），与 25.12 的 00:40 错开 2 小时
   schedule:
-    - cron: '40 0 * * *'
+    - cron: '40 2 * * *'
   repository_dispatch:
   workflow_dispatch:
     inputs:
@@ -289,7 +289,7 @@ on:
 
 #同一时间只允许一个实例，避免定时任务叠加
 concurrency:
-  group: istoreos-daily-build
+  group: istoreos-daily-build-2410
   cancel-in-progress: false
 
 env:

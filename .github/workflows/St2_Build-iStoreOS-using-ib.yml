@@ -305,7 +305,7 @@ on:
 
 #同一时间只允许一个实例，避免定时任务叠加
 concurrency:
-  group: istoreos-daily-build
+  group: istoreos-daily-build-2512
   cancel-in-progress: false
 
 env:
